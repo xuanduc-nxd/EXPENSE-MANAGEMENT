@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="482.0" prefWidth="400.0" style="-fx-background-color: #004E64;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.qltc.quanlitaichinh.controller.DoiThongTinController">
+    <children>
+        <VBox alignment="CENTER_LEFT" spacing="10.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="20.0">
+            <children>
+                <Label alignment="CENTER" maxWidth="1.7976931348623157E308" text="CẬP NHẬT THÔNG TIN" textFill="WHITE">
+                    <font><Font name="System Bold" size="22.0" /></font>
+                    <VBox.margin><Insets bottom="10.0" /></VBox.margin>
+                </Label>
+
+                <Label text="Tên hiển thị:" textFill="WHITE" />
+                <TextField fx:id="txtUser" promptText="Nhập tên mới" />
+
+                <Label text="Email:" textFill="#fff9f9" />
+                <TextField fx:id="txtEmail" promptText="Nhập email mới" />
+
+                <Label text="Mật khẩu mới (Bỏ qua nếu không đổi):" textFill="WHITE">
+                    <VBox.margin><Insets top="10.0" /></VBox.margin>
+                </Label>
+                <PasswordField fx:id="txtPassMoi" promptText="Nhập mật khẩu mới" />
+
+                <Label text="Xác nhận mật khẩu cũ (Bắt buộc):" textFill="#ff4939">
+                    <font><Font name="System Bold" size="12.0" /></font>
+                </Label>
+                <PasswordField fx:id="txtPassCu" promptText="Nhập mật khẩu hiện tại để lưu" style="-fx-border-color: #c0392b;" />
+
+                <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#btLuu" prefHeight="30.0" prefWidth="118.0" style="-fx-background-color: #27ae60;" text="LƯU THAY ĐỔI" textFill="WHITE">
+                    <font><Font name="System Bold" size="14.0" /></font>
+                    <VBox.margin><Insets top="20.0" /></VBox.margin>
+                </Button>
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#btxoa" prefHeight="39.0" prefWidth="339.0" style="-fx-background-color: #ff3c3c;" text="XOA TAI KHOAN" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+
+                <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#btHuy" prefHeight="30.0" prefWidth="237.0" style="-fx-background-color: #b9b6b6;" text="Hủy Bỏ" textFill="#ff5858">
+                    <font><Font name="System Bold" size="14.0" /></font>
+                </Button>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
